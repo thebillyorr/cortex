@@ -1,6 +1,6 @@
 # Cortex
 
-Private Markdown study notes, organized by exam.
+Public Markdown study notes, organized by exam.
 
 ## Layout
 
